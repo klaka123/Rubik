@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Rubik Helper</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: var(--tg-theme-bg-color);
+      color: var(--tg-theme-text-color);
+    }
+    h1 {
+      text-align: center;
+    }
+    .step {
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 12px;
+      background: var(--tg-theme-secondary-bg-color);
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      background: var(--tg-theme-button-color);
+      color: var(--tg-theme-button-text-color);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🧩 Сборка кубика Рубика</h1>
+
+<div class="step" id="stepText"></div>
+
+<button onclick="nextStep()">Дальше ➡️</button>
+
+<script src="script.js"></script>
+</body>
+</html>
